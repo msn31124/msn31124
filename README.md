@@ -20,7 +20,7 @@ I'm a ServiceNow Developer with hands-on experience in building and customizing 
 
 ## Tech Stack
 
-**Languages, Platforms & Tools**
+####Languages, Platforms & Tools
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-34383F?style=flat&logo=javascript&logoColor=39D353)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-34383F?style=flat&logo=servicenow&logoColor=39D353)
@@ -29,7 +29,7 @@ I'm a ServiceNow Developer with hands-on experience in building and customizing 
 ![Postman](https://img.shields.io/badge/Postman-34383F?style=flat&logo=postman&logoColor=39D353)
 ![GitHub](https://img.shields.io/badge/GitHub-34383F?style=flat&logo=github&logoColor=39D353)
 
-**ServiceNow Development**
+####ServiceNow Development
 
 ![Platform Administration](https://img.shields.io/badge/Platform_Administration-34383F?style=flat&logoColor=39D353)
 ![ITSM](https://img.shields.io/badge/ITSM-34383F?style=flat&logoColor=39D353)
@@ -41,7 +41,7 @@ I'm a ServiceNow Developer with hands-on experience in building and customizing 
 ![Client-Side Scripting](https://img.shields.io/badge/Client--Side_Scripting-34383F?style=flat&logoColor=39D353)
 ![Server-Side Scripting](https://img.shields.io/badge/Server--Side_Scripting-34383F?style=flat&logoColor=39D353)
 
-**Integrations**
+####Integrations
 
 ![REST APIs](https://img.shields.io/badge/REST_APIs_(Inbound%2FOutbound)-34383F?style=flat&logoColor=39D353)
 ![Scripted REST APIs](https://img.shields.io/badge/Scripted_REST_APIs-34383F?style=flat&logoColor=39D353)
